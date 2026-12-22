@@ -1,0 +1,5 @@
+# 밤열시 톡 robots.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://eomyulsan-cmyk.github.io/bam10talk/sitemap.xml
