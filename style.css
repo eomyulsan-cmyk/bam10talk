@@ -1536,7 +1536,7 @@ button {
 
 @media (min-width: 640px) {
   .quick-picks {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
   }
 
   .luck-grid {
