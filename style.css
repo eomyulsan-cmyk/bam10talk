@@ -1536,7 +1536,8 @@ button {
 
 @media (min-width: 640px) {
   .quick-picks {
-    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 960px;
   }
 
   .luck-grid {
@@ -1553,6 +1554,32 @@ button {
 
   .subscribe-card {
     padding: 2rem 1.8rem;
+  }
+}
+
+@media (min-width: 960px) {
+  .quick-picks {
+    grid-template-columns: repeat(5, 1fr);
+    max-width: 1000px;
+  }
+
+  .quick {
+    padding: 0.85rem 0.7rem;
+    column-gap: 0.55rem;
+  }
+
+  .quick-num {
+    width: 1.9rem;
+    height: 1.9rem;
+    font-size: 0.74rem;
+  }
+
+  .quick-label {
+    font-size: 0.98rem;
+  }
+
+  .quick-desc {
+    font-size: 0.76rem;
   }
 }
 

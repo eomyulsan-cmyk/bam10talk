@@ -119,6 +119,14 @@
     'first-text-after-breakup': {
       title: '헤어진 뒤 첫 연락, 절대 보내면 안 되는 말 vs 답장률 높은 한 줄',
       href: 'posts/first-text-after-breakup.html'
+    },
+    'reply-speed-meaning': {
+      title: '답장 속도 10분 vs 3시간 vs 하루, 진짜 의미와 대처법',
+      href: 'posts/reply-speed-meaning.html'
+    },
+    'double-text-rules': {
+      title: '먼저 두 번 연속 보내도 될까? 더블 톡 보내는 기준과 예시 문장',
+      href: 'posts/double-text-rules.html'
     }
   };
 
