@@ -1558,28 +1558,10 @@ button {
 }
 
 @media (min-width: 960px) {
+  /* 바로가기 6개: 3열 × 2줄로 균형 있게 */
   .quick-picks {
-    grid-template-columns: repeat(5, 1fr);
-    max-width: 1000px;
-  }
-
-  .quick {
-    padding: 0.85rem 0.7rem;
-    column-gap: 0.55rem;
-  }
-
-  .quick-num {
-    width: 1.9rem;
-    height: 1.9rem;
-    font-size: 0.74rem;
-  }
-
-  .quick-label {
-    font-size: 0.98rem;
-  }
-
-  .quick-desc {
-    font-size: 0.76rem;
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 960px;
   }
 }
 

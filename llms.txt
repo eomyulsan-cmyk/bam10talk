@@ -11,12 +11,13 @@
 
 ## 페이지
 
-- [홈](https://eomyulsan-cmyk.github.io/bam10talk/): 오늘의 연락운 & 타이밍 카드, 상황별 가이드 5편, 스크랩 저장 안내
+- [홈](https://eomyulsan-cmyk.github.io/bam10talk/): 오늘의 연락운 & 타이밍 카드, 상황별 가이드 6편, 스크랩 저장 안내
 - [읽씹 3시간 vs 3일, 지금 먼저 보내도 되는 타이밍 구별법](https://eomyulsan-cmyk.github.io/bam10talk/posts/read-receipt-timing.html): 읽씹·안읽씹
 - [썸남·썸녀가 미지근할 때, 부담 안 주고 온도 확인하는 카톡 3문장](https://eomyulsan-cmyk.github.io/bam10talk/posts/lukewarm-crush-3lines.html): 썸·온도차
 - [헤어진 뒤 첫 연락, 절대 보내면 안 되는 말 vs 답장률 높은 한 줄](https://eomyulsan-cmyk.github.io/bam10talk/posts/first-text-after-breakup.html): 헤어진 뒤 첫 연락
 - [답장 속도 10분 vs 3시간 vs 하루, 진짜 의미와 대처법](https://eomyulsan-cmyk.github.io/bam10talk/posts/reply-speed-meaning.html): 답장 속도
 - [먼저 두 번 연속 보내도 될까? 더블 톡 보내는 기준과 예시 문장](https://eomyulsan-cmyk.github.io/bam10talk/posts/double-text-rules.html): 더블 톡
+- [첫 데이트 끝난 날 밤 10시, 부담 없는 애프터 첫 연락 5가지](https://eomyulsan-cmyk.github.io/bam10talk/posts/after-first-date-text.html): 첫 데이트 후 연락
 
 ## 주요 문의·주의
 

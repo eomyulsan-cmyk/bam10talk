@@ -127,6 +127,10 @@
     'double-text-rules': {
       title: '먼저 두 번 연속 보내도 될까? 더블 톡 보내는 기준과 예시 문장',
       href: 'posts/double-text-rules.html'
+    },
+    'after-first-date-text': {
+      title: '첫 데이트 끝난 날 밤 10시, 부담 없는 애프터 첫 연락 5가지',
+      href: 'posts/after-first-date-text.html'
     }
   };
 
