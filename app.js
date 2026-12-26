@@ -131,6 +131,10 @@
     'after-first-date-text': {
       title: '첫 데이트 끝난 날 밤 10시, 부담 없는 애프터 첫 연락 5가지',
       href: 'posts/after-first-date-text.html'
+    },
+    'dry-reply-recovery': {
+      title: '“응”, “ㅋㅋ”, “오” 단답이 올 때, 대화를 살리는 질문 vs 멈추는 법',
+      href: 'posts/dry-reply-recovery.html'
     }
   };
 

@@ -1557,11 +1557,11 @@ button {
   }
 }
 
-@media (min-width: 960px) {
-  /* 바로가기 6개: 3열 × 2줄로 균형 있게 */
+@media (min-width: 1040px) {
+  /* 바로가기 7개: 4열 + 3열로 균형 있게 */
   .quick-picks {
-    grid-template-columns: repeat(3, 1fr);
-    max-width: 960px;
+    grid-template-columns: repeat(4, 1fr);
+    max-width: 1040px;
   }
 }
 
