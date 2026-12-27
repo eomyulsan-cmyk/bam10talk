@@ -135,6 +135,10 @@
     'dry-reply-recovery': {
       title: '“응”, “ㅋㅋ”, “오” 단답이 올 때, 대화를 살리는 질문 vs 멈추는 법',
       href: 'posts/dry-reply-recovery.html'
+    },
+    'confession-timing-check': {
+      title: '고백해도 될까? 지금 말하면 어색해지는 신호 vs 타이밍 좋은 신호',
+      href: 'posts/confession-timing-check.html'
     }
   };
 

@@ -1535,8 +1535,9 @@ button {
 /* ---------- 반응형 ---------- */
 
 @media (min-width: 640px) {
+  /* 바로가기 8개: 태블릿에서는 2열(4행), 데스크톱에서는 4열(2행) */
   .quick-picks {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     max-width: 960px;
   }
 
@@ -1558,7 +1559,7 @@ button {
 }
 
 @media (min-width: 1040px) {
-  /* 바로가기 7개: 4열 + 3열로 균형 있게 */
+  /* 바로가기 8개: 4열 + 4열로 균형 있게 */
   .quick-picks {
     grid-template-columns: repeat(4, 1fr);
     max-width: 1040px;
