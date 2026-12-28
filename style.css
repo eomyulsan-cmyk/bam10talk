@@ -1535,10 +1535,14 @@ button {
 /* ---------- 반응형 ---------- */
 
 @media (min-width: 640px) {
-  /* 바로가기 8개: 태블릿에서는 2열(4행), 데스크톱에서는 4열(2행) */
+  /* 바로가기 9개: 태블릿에서는 2열(마지막 9번은 가로 전체), 데스크톱에서는 3열(3행) */
   .quick-picks {
     grid-template-columns: repeat(2, 1fr);
     max-width: 960px;
+  }
+
+  .quick:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
   }
 
   .luck-grid {
@@ -1558,11 +1562,15 @@ button {
   }
 }
 
-@media (min-width: 1040px) {
-  /* 바로가기 8개: 4열 + 4열로 균형 있게 */
+@media (min-width: 900px) {
+  /* 바로가기 9개: 3열 × 3행으로 균형 있게 */
   .quick-picks {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     max-width: 1040px;
+  }
+
+  .quick:last-child:nth-child(odd) {
+    grid-column: auto;
   }
 }
 

@@ -139,6 +139,10 @@
     'confession-timing-check': {
       title: '고백해도 될까? 지금 말하면 어색해지는 신호 vs 타이밍 좋은 신호',
       href: 'posts/confession-timing-check.html'
+    },
+    'avoidant-partner-text': {
+      title: '연락이 뜸해질 때, 회피형·바쁨·식음 구분하는 3가지 질문',
+      href: 'posts/avoidant-partner-text.html'
     }
   };
 
