@@ -11,7 +11,7 @@
 
 ## 페이지
 
-- [홈](https://eomyulsan-cmyk.github.io/bam10talk/): 오늘의 연락운 & 타이밍 카드, 상황별 가이드 9편, 스크랩 저장 안내
+- [홈](https://eomyulsan-cmyk.github.io/bam10talk/): 오늘의 연락운 & 타이밍 카드, 상황별 가이드 10편, 스크랩 저장 안내
 - [읽씹 3시간 vs 3일, 지금 먼저 보내도 되는 타이밍 구별법](https://eomyulsan-cmyk.github.io/bam10talk/posts/read-receipt-timing.html): 읽씹·안읽씹
 - [썸남·썸녀가 미지근할 때, 부담 안 주고 온도 확인하는 카톡 3문장](https://eomyulsan-cmyk.github.io/bam10talk/posts/lukewarm-crush-3lines.html): 썸·온도차
 - [헤어진 뒤 첫 연락, 절대 보내면 안 되는 말 vs 답장률 높은 한 줄](https://eomyulsan-cmyk.github.io/bam10talk/posts/first-text-after-breakup.html): 헤어진 뒤 첫 연락
@@ -21,6 +21,7 @@
 - [“응”, “ㅋㅋ”, “오” 단답이 올 때, 대화를 살리는 질문 vs 멈추는 법](https://eomyulsan-cmyk.github.io/bam10talk/posts/dry-reply-recovery.html): 단답 대화
 - [고백해도 될까? 지금 말하면 어색해지는 신호 vs 타이밍 좋은 신호](https://eomyulsan-cmyk.github.io/bam10talk/posts/confession-timing-check.html): 고백 타이밍
 - [연락이 뜸해질 때, 회피형·바쁨·식음 구분하는 3가지 질문](https://eomyulsan-cmyk.github.io/bam10talk/posts/avoidant-partner-text.html): 연락 공백
+- [재회 전 노컨택(연락 안 하기), 진짜 효과 있는 기간과 하면 안 되는 행동](https://eomyulsan-cmyk.github.io/bam10talk/posts/no-contact-30days-guide.html): 노컨택·재회
 
 ## 주요 문의·주의
 

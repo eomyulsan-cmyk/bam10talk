@@ -143,6 +143,10 @@
     'avoidant-partner-text': {
       title: '연락이 뜸해질 때, 회피형·바쁨·식음 구분하는 3가지 질문',
       href: 'posts/avoidant-partner-text.html'
+    },
+    'no-contact-30days-guide': {
+      title: '재회 전 노컨택(연락 안 하기), 진짜 효과 있는 기간과 하면 안 되는 행동',
+      href: 'posts/no-contact-30days-guide.html'
     }
   };
 
