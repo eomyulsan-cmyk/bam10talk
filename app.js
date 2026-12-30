@@ -147,6 +147,10 @@
     'no-contact-30days-guide': {
       title: '재회 전 노컨택(연락 안 하기), 진짜 효과 있는 기간과 하면 안 되는 행동',
       href: 'posts/no-contact-30days-guide.html'
+    },
+    'birthday-text-to-ex': {
+      title: '전 연인 생일, 축하 카톡 보내도 될까? 상황별 4가지 예시',
+      href: 'posts/birthday-text-to-ex.html'
     }
   };
 

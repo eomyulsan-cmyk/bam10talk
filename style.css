@@ -1535,10 +1535,14 @@ button {
 /* ---------- 반응형 ---------- */
 
 @media (min-width: 640px) {
-  /* 바로가기 10개: 태블릿에서는 2열(5행) */
+  /* 바로가기 11개: 태블릿에서는 2열(5행 + 마지막 11번 카드는 전체 폭) */
   .quick-picks {
     grid-template-columns: repeat(2, 1fr);
     max-width: 960px;
+  }
+
+  .quick:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
   }
 
   .luck-grid {
@@ -1559,7 +1563,7 @@ button {
 }
 
 @media (min-width: 900px) {
-  /* 바로가기 10개: 3열(3+3+3) + 마지막 10번 카드는 가운데 정렬 */
+  /* 바로가기 11개: 3열(3+3+3+2) + 마지막 두 카드는 가운데 정렬 */
   .quick-picks {
     grid-template-columns: repeat(6, 1fr);
     max-width: 1040px;
@@ -1572,10 +1576,18 @@ button {
   .quick:last-child:nth-child(3n + 1) {
     grid-column: 3 / span 2;
   }
+
+  .quick:nth-last-child(2):nth-child(3n + 1) {
+    grid-column: 2 / span 2;
+  }
+
+  .quick:last-child:nth-child(3n + 2) {
+    grid-column: 4 / span 2;
+  }
 }
 
 @media (min-width: 800px) {
-  /* 가이드 10편: 3열(3+3+3) + 마지막 10번 카드는 가운데 정렬 */
+  /* 가이드 11편: 3열(3+3+3+2) + 마지막 두 카드는 가운데 정렬 */
   .guides-grid {
     grid-template-columns: repeat(6, 1fr);
   }
@@ -1586,6 +1598,14 @@ button {
 
   .guide-card:last-child:nth-child(3n + 1) {
     grid-column: 3 / span 2;
+  }
+
+  .guide-card:nth-last-child(2):nth-child(3n + 1) {
+    grid-column: 2 / span 2;
+  }
+
+  .guide-card:last-child:nth-child(3n + 2) {
+    grid-column: 4 / span 2;
   }
 
   .hero {
