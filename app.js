@@ -151,6 +151,10 @@
     'birthday-text-to-ex': {
       title: '전 연인 생일, 축하 카톡 보내도 될까? 상황별 4가지 예시',
       href: 'posts/birthday-text-to-ex.html'
+    },
+    'new-year-text-to-ex': {
+      title: '새해 첫날, 전 연인·썸에게 인사 카톡 보내도 될까? 상황별 4가지 예시',
+      href: 'posts/new-year-text-to-ex.html'
     }
   };
 

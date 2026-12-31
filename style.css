@@ -1535,7 +1535,7 @@ button {
 /* ---------- 반응형 ---------- */
 
 @media (min-width: 640px) {
-  /* 바로가기 11개: 태블릿에서는 2열(5행 + 마지막 11번 카드는 전체 폭) */
+  /* 바로가기 12개: 태블릿에서는 2열 6행으로 깔끔하게 떨어짐(홀수 개일 때만 마지막 카드 전체 폭 규칙 적용) */
   .quick-picks {
     grid-template-columns: repeat(2, 1fr);
     max-width: 960px;
@@ -1563,7 +1563,7 @@ button {
 }
 
 @media (min-width: 900px) {
-  /* 바로가기 11개: 3열(3+3+3+2) + 마지막 두 카드는 가운데 정렬 */
+  /* 바로가기 12개: 3열 4행으로 깔끔하게 떨어짐(3+3+3+2로 남을 때만 마지막 두 카드 가운데 정렬 규칙 적용) */
   .quick-picks {
     grid-template-columns: repeat(6, 1fr);
     max-width: 1040px;
@@ -1587,7 +1587,7 @@ button {
 }
 
 @media (min-width: 800px) {
-  /* 가이드 11편: 3열(3+3+3+2) + 마지막 두 카드는 가운데 정렬 */
+  /* 가이드 12편: 3열 4행으로 깔끔하게 떨어짐(3+3+3+2로 남을 때만 마지막 두 카드 가운데 정렬 규칙 적용) */
   .guides-grid {
     grid-template-columns: repeat(6, 1fr);
   }
