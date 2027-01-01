@@ -1587,7 +1587,7 @@ button {
 }
 
 @media (min-width: 800px) {
-  /* 가이드 12편: 3열 4행으로 깔끔하게 떨어짐(3+3+3+2로 남을 때만 마지막 두 카드 가운데 정렬 규칙 적용) */
+  /* 가이드 13편: 3열 4행 뒤 마지막 한 장은 :last-child:nth-child(3n + 1) 규칙으로 가운데 정렬됨(3+3+3+2로 남을 때는 마지막 두 카드 가운데 정렬 규칙 적용) */
   .guides-grid {
     grid-template-columns: repeat(6, 1fr);
   }

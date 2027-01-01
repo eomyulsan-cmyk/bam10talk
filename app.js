@@ -155,6 +155,10 @@
     'new-year-text-to-ex': {
       title: '새해 첫날, 전 연인·썸에게 인사 카톡 보내도 될까? 상황별 4가지 예시',
       href: 'posts/new-year-text-to-ex.html'
+    },
+    'apology-text-after-fight': {
+      title: '연인과 다툰 뒤 먼저 연락, 사과 카톡 언제 보낼까? 상황별 타이밍과 문장 5개',
+      href: 'posts/apology-text-after-fight.html'
     }
   };
 
