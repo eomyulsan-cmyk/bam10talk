@@ -159,6 +159,10 @@
     'apology-text-after-fight': {
       title: '연인과 다툰 뒤 먼저 연락, 사과 카톡 언제 보낼까? 상황별 타이밍과 문장 5개',
       href: 'posts/apology-text-after-fight.html'
+    },
+    'drunk-text-recovery': {
+      title: '술 김에 보낸 카톡, 다음 날 아침 어떻게 수습할까? 상황별 대처와 문장 5개',
+      href: 'posts/drunk-text-recovery.html'
     }
   };
 
